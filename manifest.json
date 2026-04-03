@@ -1,0 +1,53 @@
+{
+  "name": "daisyui",
+  "version": "1.0.0",
+  "author": "HydeUI Team",
+  "entry_point": "main.lua",
+  "required_api": "1",
+  "enabled": true,
+  "permissions": [
+    "log",
+    "events",
+    "storage",
+    "ui",
+    {
+      "type": "http",
+      "scope": {
+        "domains": [
+          "cdn.jsdelivr.net"
+        ]
+      }
+    },
+    {
+      "type": "fs_read",
+      "scope": {
+        "paths": [
+          "assets/css/**",
+          "tailwind.config.js"
+        ]
+      }
+    },
+    {
+      "type": "fs_write",
+      "scope": {
+        "paths": [
+          "assets/css/**"
+        ]
+      }
+    }
+  ],
+  "capabilities": [
+    "ui-components",
+    "tailwind",
+    "daisyui"
+  ],
+  "resources": {
+    "memory_mb": 256,
+    "storage_mb": 100,
+    "timeout_ms": 120000,
+    "cpu_percent": 75
+  },
+  "id": "hyde.daisyui",
+  "description": "DaisyUI component library integration providing 50+ beautiful UI components for Tailwind CSS with automatic configuration and theme support",
+  "homepage": "https://github.com/alextheberge/hyde-plugin-daisyui"
+}
